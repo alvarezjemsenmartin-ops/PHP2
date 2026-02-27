@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap');
+
+body{
+    font-family: 'Quicksand', sans-serif;
+    background-color: #e6faff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+form{
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 15px 35px rgba(0, 170, 255, 0.2);
+    text-align: center;
+    width: 350px;
+    border: 3px solid #b3ecff;
+}
+
+h1{
+    color: #4cc9f0;
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+p{
+    color: #6bbdd6;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+input[type="text"]{
+    width: 90%;
+    padding: 12px;
+    border-radius: 20px;
+    border: 2px solid #b3ecff;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+input[type="text"]:focus{
+    border-color: #4cc9f0;
+    box-shadow: 0 0 10px rgba(76, 201, 240, 0.4);
+}
+
+input[type="submit"]{
+    margin-top: 20px;
+    padding: 10px 25px;
+    border-radius: 25px;
+    border: none;
+    background: #4cc9f0;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(76, 201, 240, 0.3);
+}
+
+input[type="submit"]:hover{
+    background: #3bb3da;
+    transform: scale(1.05);
+}
+
+body{
+    flex-direction: column;
+}
